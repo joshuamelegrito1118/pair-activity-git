@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef3f9;
+    color: #263445;
+}
+
+
+header {
+    background: linear-gradient(135deg, #102b50, #1769aa);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+    border-bottom: 5px solid #38bdf8;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+header p {
+    color: #dbeafe;
+    font-size: 16px;
+}
+
+
+.container {
+    width: 85%;
+    max-width: 950px;
+    margin: 50px auto;
+}
+
+
+.card {
+    background: white;
+    padding: 35px;
+    margin-bottom: 30px;
+    border-radius: 15px;
+    border-left: 5px solid #1677c8;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.card h2 {
+    color: #124477;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.card p {
+    line-height: 1.8;
+    color: #526174;
+    font-size: 16px;
+}
+
+
+.members {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.members a {
+    background: linear-gradient(135deg, #1769aa, #2495d0);
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.members a:hover {
+    background: #102b50;
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+    background: #102b50;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 70px;
+    border-top: 4px solid #38bdf8;
+}
+
+footer p {
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+
+.profile {
+    text-align: center;
+    padding: 45px;
+}
+
+.profile h2 {
+    color: #1769aa;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.profile p {
+    margin: 15px 0;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .members {
+        flex-direction: column;
+    }
+
+    .members a {
+        text-align: center;
+    }
+}
